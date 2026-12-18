@@ -1,0 +1,17 @@
+{
+  "mode": "mock",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Отвечай кратко."
+    },
+    {
+      "role": "user",
+      "content": "Проверка сбоя"
+    },
+    {
+      "role": "assistant",
+      "content": "[ИМИТАЦИЯ] Проверка сбоя"
+    }
+  ]
+}
